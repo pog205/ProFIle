@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+            padding: 30px;
+        }
+        .container {
+            background-color: white;
+            border-radius: 10px;
+            max-width: 450px;
+            margin: auto;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+        h2 {
+            color: #4CAF50;
+        }
+        .otp {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 5px;
+            color: #ff5722;
+        }
+        p {
+            margin: 15px 0;
+        }
+        .footer {
+            font-size: 12px;
+            color: #888;
+            margin-top: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Xin chào,</h2>
+    <p>Mã xác thực (OTP) của bạn là:</p>
+    <div class="otp" th:text="${otp}"></div>
+
+    <p>Mã này có hiệu lực trong <b>5 phút</b>.
+        Vui lòng không chia sẻ mã này với bất kỳ ai.</p>
+
+    <div class="footer">
+        Cảm ơn bạn đã sử dụng dịch vụ của chúng tôi.<br>
+        <b>© 2025 YourCompany</b>
+    </div>
+</div>
+</body>
+</html>
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+            padding: 30px;
+        }
+        .container {
+            background-color: white;
+            border-radius: 10px;
+            max-width: 450px;
+            margin: auto;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+        h2 {
+            color: #4CAF50;
+        }
+        .otp {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 5px;
+            color: #ff5722;
+        }
+        p {
+            margin: 15px 0;
+        }
+        .footer {
+            font-size: 12px;
+            color: #888;
+            margin-top: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Xin chào,</h2>
+    <p>Mã xác thực (OTP) của bạn là:</p>
+    <div class="otp" th:text="${otp}"></div>
+
+    <p>Mã này có hiệu lực trong <b>5 phút</b>.
+        Vui lòng không chia sẻ mã này với bất kỳ ai.</p>
+
+    <div class="footer">
+        Cảm ơn bạn đã sử dụng dịch vụ của chúng tôi.<br>
+        <b>© 2025 YourCompany</b>
+    </div>
+</div>
+</body>
+</html>
